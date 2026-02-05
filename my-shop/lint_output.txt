@@ -1,0 +1,22 @@
+
+> my-shop@0.0.0 lint
+> eslint .
+
+
+C:\Users\LAPTEX\OneDrive\Desktop\personal\bridgeon\sneak\my-shop\src\components\ProductCard.jsx
+  25:9   error  'handleAddToCart' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u  no-unused-vars
+  93:28  error  'product' is not defined                                                                         no-undef
+
+C:\Users\LAPTEX\OneDrive\Desktop\personal\bridgeon\sneak\my-shop\src\context\AuthContext.jsx
+  79:14  error  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\LAPTEX\OneDrive\Desktop\personal\bridgeon\sneak\my-shop\src\context\CartContext.jsx
+   33:6   warning  React Hook useEffect has a missing dependency: 'loadCart'. Either include it or remove the dependency array                     react-hooks/exhaustive-deps
+   55:11  error    'exists' is assigned a value but never used. Allowed unused vars must match /^[A-Z_]/u                                          no-unused-vars
+  127:14  error    Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+C:\Users\LAPTEX\OneDrive\Desktop\personal\bridgeon\sneak\my-shop\src\context\WishlistContext.jsx
+  79:14  error  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+
+✖ 7 problems (6 errors, 1 warning)
+
